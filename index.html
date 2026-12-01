@@ -520,6 +520,13 @@ body.sc.vstep #vignette{background:linear-gradient(90deg,rgba(0,0,0,.35) 0%,rgba
   .card:has(.hl.warn) li:before{top:11px}
   .card:has(.hl.warn) p.lead{margin:4px 0 8px;font-size:13.5px;line-height:1.55}
   .card:has(.hl.warn) .hl.warn{margin:0 0 10px!important}
+  .card:has(.q) .chip{display:none}
+  .card:has(.q) li{padding-top:3px;padding-bottom:3px;font-size:13.5px;line-height:1.5}
+  .card:has(.q) li:before{top:11px}
+  .card:has(.q) .q li i{top:4px}
+  .card:has(.q) h4{margin:10px 0 4px}
+  .card:has(.q) h2{margin-bottom:8px}
+  .card:has(.q) p.note{margin-top:8px}
 }
 
 </style>
@@ -629,10 +636,8 @@ window.STEP_HTML=[
 `<span class="tag gr">직접 기획·개발·운영 중인 장학 서비스 3종</span><h2>학생이 묻지 않고도<br>스스로 확인하는 서비스</h2><ol class="svc"><li><i>1</i><b>내 장학금 자가진단</b><span>학자금지원구간·학년·계열·평점을 넣으면 받을 수 있는 장학금과 예상 금액·신청 방법을 안내</span><span class="stat">누적 방문 13,600여 회 · 맞춤 진단 2,100여 회</span><a class="mini" href="https://kmu-scholarship.pages.dev/" target="_blank" rel="noopener">열어 보기 ↗</a></li><li><i>2</i><b>계명대 장학금 캘린더</b><span>신청 기간·지급 예정일을 한 달력에 — 재무팀 전표 일정이 들어오는 대로 바로 반영</span><span class="stat">누적 방문 750여 회</span><a class="mini" href="https://k-link.pages.dev/" target="_blank" rel="noopener">열어 보기 ↗</a></li><li><i>3</i><b>천원의 아침밥 실시간 현황</b><span>식수 집계를 자동화하고 배식 현황을 실시간 공개 — 학생의 헛걸음을 줄임</span><span class="stat">10. 31. 기준 17,093식 · 누적 방문 5,400여 회</span><a class="mini" href="https://kmu-scholarship.pages.dev/breakfast" target="_blank" rel="noopener">열어 보기 ↗</a></li></ol><div class="hl">직접 개발한 서비스는 <b>많은 학생이 이용하며 좋은 호응</b>을 얻었고, 「장학금 자가진단」은 <b>저작권 등록</b>으로 지식재산 가치도 인정받았습니다.</div><div class="hl">업무 현장의 불편과 개선점은 그 분야를 가장 잘 아는 <b>일선의 구성원</b>이 가장 먼저 찾아냅니다.</div>`,
 /* 3 연구 구조 */
 `<div class="hl warn" style="margin:0 0 14px"><b>하지만 한계도 분명했습니다.</b> 담당자 한 명에게 개발과 운영이 집중되어, 담당자가 바뀌면 계속 운영하거나 다른 부서로 넓히기 어렵습니다.</div><span class="tag">연구 범위 · 개발에서 확산까지</span><h2>직원이 만들고,<br>대학이 함께 키웁니다</h2><p class="lead">한 사람의 시도를 <b>모든 직원이 할 수 있는 대학의 체계</b>로 만들기 위해 세 단계를 연구합니다.</p><ul><li><b>(직원 개발)</b> 개발 경험이 없는 직원이 반복 문의·수작업 중 개선 과제를 찾고, 생성형 AI로 시제품을 만들어 실제 사용자와 함께 시험·수정하는 과정</li><li><b>(대학의 지원과 검수)</b> 실습 교육과 멘토링, 실제 업무에 적용할 때 필요한 보안·개인정보 검토 기준, 운영 책임과 인수인계 절차</li><li><b>(공유와 확산)</b> 직원이 만든 도구와 제작 방법을 공유하고, 다른 부서 직원이 본인 업무에 맞게 수정·활용하는 방안</li></ul><div class="hl">우리 대학은 이미 생성형 AI 플랫폼과 「AI 활용 가이드라인」(2026. 9.)을 갖추었습니다. 이제 필요한 것은 <b>직원이 만든 도구를 검수·등록·공유하는 절차</b>입니다.</div>`,
-/* 4 사전연구 */
-`<span class="tag">출국 전 · 사전연구</span><h2>세 가지 질문을 들고 갑니다</h2><ul class="q"><li><i>1</i>개발 경험이 없는 직원은 어떤 지원을 받으면 <b>자기 업무에 필요한 첫 도구</b>를 만들 수 있는가?<br><span class="chip">과제 선정</span><span class="chip">실습 교육</span><span class="chip">멘토·지원 부서</span></li><li><i>2</i>직원이 만든 도구를 실제 업무에 적용하기까지 <b>누가 무엇을 검토하고, 누가 운영</b>하는가?<br><span class="chip">시범·정식 도입 기준</span><span class="chip">보안·개인정보</span><span class="chip">인수인계</span></li><li><i>3</i>한 직원의 개발 경험을 <b>어떻게 본인 업무에 적용·활용</b>하며, 대학은 그 효과를 어떻게 확인하는가?<br><span class="chip">공유·수정 활용</span><span class="chip">성과 인정</span><span class="chip">처리 시간·문의 건수</span></li></ul><h4>출국 전에 할 일</h4><ul><li>방문기관의 AI 활용 지침, 직원 교육과정, 업무 도구 개발·공유 사례 조사</li><li>우리 대학 <b>AI 활용 가이드라인·AI 플랫폼 운영 현황</b> 및 국내 대학 사례와 비교</li><li><b>본인 담당</b> — 장학 서비스 3종의 개발 계기·시험·수정 과정·이용 실적을 정리하고, 담당자 혼자 해결해야 했던 어려움을 추려 <b>현장 질문지</b>에 반영</li></ul>`,
-/* 5 인천 출국 */
-`<span class="tag alt">2027. 1. 19.(화) · 인천 출국</span><h2>10박 12일,<br>실리콘밸리로 떠납니다</h2><h4>가방에 넣어 가는 것</h4><ul><li><b>공통 질문</b> — “귀 기관의 직원이 이런 도구를 제안했다면, 어떤 지원을 받아 만들고 어떤 검토를 거쳐 실제 업무에 도입할 수 있는가?”</li><li><b>우리 대학 사례 시연 자료</b> — 장학 서비스 3종의 실제 작동 화면</li><li><b>비교표 양식</b> — ‘직원 교육·개발 지원 / 검수·승인 기준 / 운영·인수인계 / 부서 간 공유·활용’ 4개 항목</li></ul><p class="note">다음으로 넘기면 태평양을 건너 샌프란시스코로 날아갑니다 ✈</p>`,
+/* 4 사전연구·인천 출국 */
+`<span class="tag">출국 전 · 사전연구</span><span class="tag alt" style="margin-left:6px">2027. 1. 19.(화) 인천 출국</span><h2>세 가지 질문을 들고<br>실리콘밸리로 떠납니다</h2><ul class="q"><li><i>1</i>개발 경험이 없는 직원은 어떤 지원을 받으면 <b>자기 업무에 필요한 첫 도구</b>를 만들 수 있는가?<br><span class="chip">과제 선정</span><span class="chip">실습 교육</span><span class="chip">멘토·지원 부서</span></li><li><i>2</i>직원이 만든 도구를 실제 업무에 적용하기까지 <b>누가 무엇을 검토하고, 누가 운영</b>하는가?<br><span class="chip">시범·정식 도입 기준</span><span class="chip">보안·개인정보</span><span class="chip">인수인계</span></li><li><i>3</i>한 직원의 개발 경험을 <b>어떻게 본인 업무에 적용·활용</b>하며, 대학은 그 효과를 어떻게 확인하는가?<br><span class="chip">공유·수정 활용</span><span class="chip">성과 인정</span><span class="chip">처리 시간·문의 건수</span></li></ul><h4>출국 전 준비</h4><ul><li><b>사례 조사</b> — 방문기관의 AI 활용 지침·직원 교육과정·도구 개발·공유 사례를 우리 대학 <b>AI 활용 가이드라인·AI 플랫폼 운영 현황</b>, 국내 대학 사례와 비교</li><li><b>본인 담당</b> — 장학 서비스 3종의 개발 계기·시험·수정 과정·이용 실적과 혼자 해결해야 했던 어려움을 정리해 <b>현장 질문지</b>와 <b>시연 자료</b>로 준비</li><li><b>비교표 양식</b> — 직원 교육·개발 지원 / 검수·승인 기준 / 운영·인수인계 / 부서 간 공유·활용 4개 항목</li></ul><p class="note">10박 12일 일정 · 다음으로 넘기면 샌프란시스코로 날아갑니다 ✈</p>`,
 /* 6 샌프란시스코 */
 `<span class="tag alt">샌프란시스코·실리콘밸리 도착</span><h2>다섯 곳에서<br>답을 찾습니다</h2><ul><li><b>Stanford · UC Berkeley</b> — 직원이 교내 AI 플랫폼(<b>AI Playground</b>, <b>Campus AI Sandbox</b>)에서 업무용 도구를 만들 때 받는 교육·지원과 데이터별 사용 기준</li><li><b>Minerva University</b> — 현장 직원이 학생의 어려움을 파악해 디지털 서비스 개선에 반영하는 방식</li><li><b>OpenAI · Google</b> — <b>ChatGPT Edu</b>·<b>Gemini for Education</b>에서 직원이 코딩 없이 업무용 AI 비서를 만들고 구성원과 공유하는 범위와 관리 방식</li></ul><h4>함께 비교할 사례</h4><ul><li><b>UC 샌디에이고</b> — 직원의 AI 아이디어를 제안·검토해 시범 과제로 선정하는 절차</li><li><b>조지아주립대 ‘Pounce’</b> — 학생에게 필요한 시점에 먼저 안내하고 효과를 측정하는 방법</li></ul>`,
 /* 7 Stanford */
@@ -702,8 +707,7 @@ var STEPS=[
  {nav:'계명대',sub:'출발점',cam:C([128.4874,35.8558],15.7,62,-28,{orbit:1,place:'daegu',loc:'대구 · 계명대학교 성서캠퍼스'})},
  {nav:'직접 만든 서비스',sub:'3가지',cam:C([128.4874,35.8558],15.1,55,-10,{orbit:1,place:'daegu',loc:'대구 · 계명대학교 성서캠퍼스'}),show:'trio'},
  {nav:'연구 범위',sub:'개발→확산',cam:C([128.4874,35.8558],13.4,50,35,{orbit:1,place:'daegu',loc:'대구 · 계명대학교 성서캠퍼스'}),show:'flow'},
- {nav:'사전연구',sub:'출국 전',cam:C([127.6,36.3],6.3,28,-8,{place:'daegu',loc:'대한민국'})},
- {nav:'인천 출국',sub:'1. 19.(화)',cam:C([126.4506,37.4492],13.4,58,35,{orbit:1,place:'icn',loc:'인천국제공항'})},
+ {nav:'사전연구·출국',sub:'1. 19.(화)',cam:C([127.6,36.3],6.3,28,-8,{place:'icn',loc:'대한민국 · 인천국제공항 출국'})},
  {nav:'샌프란시스코',sub:'도착',cam:C([-122.26,37.63],9.25,48,-12,{loc:'샌프란시스코 베이 에어리어'}),flightFrom:'icn',flightTo:'bayArrive'},
  {nav:'Stanford',sub:'방문 ①',cam:C([-122.1697,37.4275],16.1,63,-20,{orbit:1,place:'stanford',loc:'Stanford University · 스탠퍼드'}),show:'v_stanford'},
  {nav:'UC Berkeley',sub:'방문 ②',cam:C([-122.2578,37.8716],16.1,63,10,{orbit:1,place:'berkeley',loc:'UC Berkeley · 버클리'}),show:'v_berkeley'},
