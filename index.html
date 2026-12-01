@@ -679,7 +679,7 @@ var P={
   openai:{c:[-122.3889,37.7684],name:'OpenAI',sub:'샌프란시스코 미션베이',minz:7.5,side:'right'},
   google:{c:[-122.0841,37.4220],name:'Google',sub:'마운틴뷰',minz:7.5,side:'right'}
 };
-function C(center,zoom,pitch,bearing,o){o=o||{};return {center:center,zoom:zoom,pitch:pitch||0,bearing:bearing||0,orbit:!!o.orbit,place:o.place||null,loc:o.loc||''};}
+function C(center,zoom,pitch,bearing,o){o=o||{};return {center:center,zoom:zoom,pitch:pitch||0,bearing:bearing||0,orbit:false,place:o.place||null,loc:o.loc||''};}
 var STEPS=[
  {nav:'시작',sub:'',cam:C([172,30],1.55,0,0,{loc:'태평양 상공'})},
  {nav:'계명대',sub:'출발점',cam:C([128.4874,35.8558],15.7,62,-28,{orbit:1,place:'daegu',loc:'대구 · 계명대학교 성서캠퍼스'})},
